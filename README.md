@@ -5,7 +5,7 @@
 [![reproducibility](https://github.com/YesselmanLabPublications/2026_Rubric_paper/actions/workflows/reproducibility.yml/badge.svg)](https://github.com/YesselmanLabPublications/2026_Rubric_paper/actions/workflows/reproducibility.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-bioRxiv link: XXXX
+bioRxiv: https://doi.org/10.64898/2026.11.20.767675
 
 By Kamshinen J. Dewan and Joseph D. Yesselman
 Contact: jyesselm@unl.edu
